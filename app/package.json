@@ -19,7 +19,7 @@
     "audit": "npm audit --audit-level=high"
   },
   "dependencies": {
-    "@azure/cosmos": "^4.10.1",
+    "@azure/cosmos": "^4.10.2",
     "@azure/identity": "^4.14.1",
     "@azure/keyvault-secrets": "^4.12.0",
     "discord.js": "^14.28.0",
